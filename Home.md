@@ -3,7 +3,7 @@ All of the current problems with this code are listed below. Once you choose an 
 
 ## Current issues:
 
-- figure out the equivalent of innerHTML in Raphael and fix the getCRN() function
+- figure out the equivalent of innerHTML in Raphael and fix the getCRN() function AA
 - move the CRN search box to the right side of the page
 - Add a browse section that resembles this layout:
    
