@@ -8,13 +8,9 @@ All of the current problems with this code are listed below. Once you choose an 
 - Add a browse section that resembles this layout:
    
         Browse:
-
         By Distribution Requirement:
-
             Follow this link: (link to Katy's course finder)
-
         By Department:
-
             Dropdown with Depts (once you click on a department, object pops up with a table of available courses)
 
 - only highlight when there is course information (and display more information about the course?)
