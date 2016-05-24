@@ -5,7 +5,7 @@ All of the current problems with this code are listed below. Once you choose an 
 
 1. figure out the equivalent of innerHTML in Raphael and fix the getCRN() function
 2. move the CRN search box to the right side of the page
-3. Add a browse section that resembles this layout:
+- Add a browse section that resembles this layout:
      
     Browse:
     By Distribution Requirement:
